@@ -350,6 +350,7 @@ Quickly navigate through categories and uncover the most innovative AI-powered c
 | **[Goose](https://goose.ai)** | AI-powered development task automation platform | Development automation |
 | **[JunieAI (JetBrains)](https://jetbrains.com/junie)** | AI agent integrated with JetBrains IDEs, planning, writing, testing, and refactoring code | IDE-embedded AI coding |
 | **[OpenHands (OpenDevin)](https://github.com/All-Hands-AI/OpenHands)** | Open-source autonomous software engineer supporting full dev lifecycle | End-to-end autonomous development |
+| **[Orkas](https://github.com/Orkas-AI/Orkas)** | Open-source desktop workspace that coordinates repository-aware coding, focused tests, and reviewable handoffs | Local project development |
 | **[Potpie](https://potpie.ai)** | Streamlined AI coding agent automating software development pipelines | Workflow automation |
 | **[Pythagora](https://pythagora.ai)** | Conversational AI agent handling full-stack app building and iterative dev | Conversational full-stack dev |
 | **[Replit Agent 3](https://replit.com)** | Latest Replit agent with extended runtime, self-debugging loop, and multi-agent capabilities | Extended autonomous coding sessions |
