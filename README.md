@@ -93,6 +93,7 @@ Quickly navigate through categories and uncover the most innovative AI-powered c
 | **[Windsurf](https://codeium.com/windsurf)** | AI-powered code editor with powerful flexible coding agent beyond simple autocompletion | Advanced development workflows |
 | **[Zed](https://zed.dev)** | High-performance, multiplayer code editor built in Rust with integrated AI assistance | Collaborative coding, performance |
 | **[ZZZ Code AI](https://zzzcode.ai)** | AI tool for code generation, debugging, and developer query resolution | Multi-language support, debugging |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 **[⬆ Back to Top](#supercharged-ai-dev-tools)**
 
