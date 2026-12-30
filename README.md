@@ -636,6 +636,7 @@ Quickly navigate through categories and uncover the most innovative AI-powered c
 | **[Splunk AI Analytics](https://splunk.com)** | Enterprise data analysis with AI-driven automation, anomaly detection, predictive analytics, and operational intelligence | Enterprise logging, security analytics |
 | **[Tableau AI](https://tableau.com)** | Business intelligence platform with AI-powered insights, automated analytics, and natural language querying | Data visualization, business analytics |
 | **[Whatagraph](https://whatagraph.com)** | AI-powered reporting with customizable visualizations and automated data cleaning from multiple sources | Marketing analytics, reporting automation |
+| **[NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi)** | Compares step-level observations across recorded n8n agent runs | Identifying where reported token usage changed |
 
 **[⬆ Back to Top](#supercharged-ai-dev-tools)**
 
